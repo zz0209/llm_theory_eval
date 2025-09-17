@@ -1,0 +1,22 @@
+# Core
+openai>=1.40.0
+pandas>=2.2.2
+numpy>=1.26.4
+scipy>=1.13.1
+scikit-learn>=1.4.2
+pyyaml>=6.0.1
+matplotlib>=3.8.4
+seaborn>=0.13.2
+statsmodels>=0.14.2
+joblib>=1.4.2
+tqdm>=4.66.4
+
+# Excel and data IO
+openpyxl>=3.1.3
+xlrd>=2.0.1
+
+# Plotting
+plotnine>=0.13.6
+
+# Testing
+pytest>=8.3.1
